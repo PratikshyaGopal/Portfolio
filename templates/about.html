@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Pratikshya Gopal Prusty</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/pp\templates\about.html" class="active">About</a>
+                <a href="/projects">Projects</a>
+                <a href="/contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 style="text-align: center; margin-bottom: 3rem; font-size: clamp(2.5rem, 5vw, 3.5rem);">About Me</h1>
+        
+        <div class="card">
+            <h2>My Journey</h2>
+            <p>
+                I am a software developer with experience in Python, Flask, and front-end technologies. 
+                My passion lies in building creative, responsive, and dynamic web applications that bridge 
+                the gap between complex technology and user-friendly experiences.
+            </p>
+            <p>
+                What drives me is the endless possibility to create something meaningful through code. 
+                Every project is an opportunity to solve problems, learn new technologies, and contribute 
+                to the digital world we live in.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Education</h2>
+            <div style="margin-bottom: 1.5rem;">
+                <h3>Current - Bachelor of Technology in Computer Science (AI Specialization)</h3>
+                <p style="color: var(--text-muted); margin-bottom: 0.5rem;">NIST, Berhampur</p>
+                <p>
+                    Currently pursuing my degree with a focus on Artificial Intelligence. This journey reflects 
+                    my commitment to continuous learning and passion for leveraging AI to solve modern challenges. 
+                    I'm exploring machine learning algorithms, neural networks, and their practical applications 
+                    in software development.
+                </p>
+            </div>
+            
+            <div style="margin-bottom: 1.5rem;">
+                <h3>Higher Secondary Education (11th & 12th)</h3>
+                <p style="color: var(--text-muted); margin-bottom: 0.5rem;">Saraswati Vidya Mandir, Kalinga Road Aska</p>
+                <p>
+                    Developed a strong foundation in science and technology during my higher secondary education. 
+                    This period sparked my interest in computer science and set the stage for my future academic pursuits.
+                </p>
+            </div>
+            
+            <div>
+                <h3>Secondary Education (10th Grade)</h3>
+                <p style="color: var(--text-muted); margin-bottom: 0.5rem;">S.S.V.M., Hinjilicut</p>
+                <p>
+                    Successfully completed my foundational education, which provided the academic groundwork 
+                    for my continued learning journey in technology and computer science.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Personal Information</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                <div>
+                    <p><strong>Full Name:</strong> Pratikshya Gopal Prusty</p>
+                    <p><strong>Date of Birth:</strong> November 7, 2004</p>
+                    <p><strong>Location:</strong> Berhampur, Odisha, India</p>
+                </div>
+                <div>
+                    <p><strong>Field of Study:</strong> Computer Science & AI</p>
+                    <p><strong>Languages:</strong> English, Hindi, Odia</p>
+                    <p><strong>Status:</strong> Student & Developer</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Interests & Hobbies</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                <div>
+                    <h3>🏏 Sports & Gaming</h3>
+                    <p>
+                        I'm passionate about cricket and enjoy both watching and playing the sport. 
+                        I also love exploring both offline and online games, which help me unwind 
+                        and sometimes inspire creative solutions for coding challenges.
+                    </p>
+                </div>
+                <div>
+                    <h3>🎨 Creative Arts</h3>
+                    <p>
+                        Drawing has always been a creative outlet for me. It helps me think visually 
+                        and often influences my approach to UI/UX design in my development projects.
+                    </p>
+                </div>
+                <div>
+                    <h3>✈️ Travel & Exploration</h3>
+                    <p>
+                        I love travelling and exploring new places. Each journey brings new perspectives 
+                        and experiences that enrich my understanding of different cultures and ways of thinking.
+                    </p>
+                </div>
+                <div>
+                    <h3>💻 Technology & Learning</h3>
+                    <p>
+                        Constantly learning new technologies, frameworks, and programming languages. 
+                        I believe in staying updated with the latest trends in software development and AI.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Skills & Technologies</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+                <div>
+                    <h3>Programming Languages</h3>
+                    <p>Python, JavaScript, HTML, CSS</p>
+                </div>
+                <div>
+                    <h3>Web Development</h3>
+                    <p>Flask, Responsive Design, API Integration</p>
+                </div>
+                <div>
+                    <h3>Tools & Technologies</h3>
+                    <p>Git, VS Code, Database Management</p>
+                </div>
+                <div>
+                    <h3>Areas of Interest</h3>
+                    <p>Artificial Intelligence, Machine Learning, Web Development</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Achievements & Future Goals</h2>
+            <p style="margin-bottom: 1.5rem;">
+                While I'm still early in my journey, I'm committed to building a strong foundation 
+                in software development and AI. My current focus is on:
+            </p>
+            <ul style="color: var(--text-secondary); margin-left: 1.5rem;">
+                <li>Mastering full-stack web development</li>
+                <li>Building practical AI applications</li>
+                <li>Contributing to open-source projects</li>
+                <li>Developing problem-solving skills through coding challenges</li>
+                <li>Creating projects that have real-world impact</li>
+            </ul>
+            <p style="margin-top: 1.5rem; font-style: italic; color: var(--text-muted);">
+                "The best way to predict the future is to create it." - This philosophy drives my 
+                approach to learning and development.
+            </p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('nav a');
+            const currentPath = window.location.pathname;
+            
+            navLinks.forEach(link => {
+                if (link.getAttribute('href') === currentPath) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

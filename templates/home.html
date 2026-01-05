@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratikshya Gopal Prusty - Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="/" class="active">Home</a>
+                <a href="/about">About</a>
+                <a href="/pp\templates\projects.html">Projects</a>
+                <a href="/pp\templates\contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="hero">
+            <div class="profile-section">
+                <!-- Profile Picture Placeholder - Replace with actual image -->
+                <div class="profile-pic floating">
+                    <!-- Option 1: Using initials as placeholder -->
+                    <!-- Option 2: Replace with actual image when available -->
+                
+                </div>
+            </div>
+            
+            <h1>Pratikshya Gopal Prusty</h1>
+            <p class="subtitle">Software Developer & AI Enthusiast</p>
+            <p class="description">
+                Passionate about creating innovative solutions through code. Currently pursuing B.Tech in Computer Science 
+                with specialization in Artificial Intelligence at NIST UNIVERSITY, Berhampur. I love building creative, responsive, 
+                and dynamic web applications that solve real-world problems.
+            </p>
+            
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+                <a href="/projects" class="btn btn-primary">View My Work</a>
+                <a href="/contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </section>
+
+        <section style="margin-top: 4rem;">
+            <div class="card">
+                <h2>Welcome to My Digital Space</h2>
+                <p>
+                    I'm a dedicated software developer with a passion for creating meaningful digital experiences. 
+                    My journey in technology started with a curiosity about how things work and has evolved into 
+                    a deep appreciation for the art of problem-solving through code.
+                </p>
+                <p>
+                    Currently, I'm focused on web development using modern technologies like Flask, Python, and 
+                    front-end frameworks. I believe in writing clean, efficient code and creating user-centered 
+                    designs that make technology accessible and enjoyable for everyone.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>What I'm Currently Working On</h2>
+                <p>
+                    🔭 Exploring the intersection of AI and web development<br>
+                    🌱 Learning advanced machine learning techniques<br>
+                    💡 Building responsive and interactive web applications<br>
+                    🎯 Contributing to open-source projects
+                </p>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Add smooth scrolling and active link highlighting
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('nav a');
+            const currentPath = window.location.pathname;
+            
+            navLinks.forEach(link => {
+                if (link.getAttribute('href') === currentPath) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
